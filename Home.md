@@ -1,8 +1,31 @@
+*wip, feel free to edit*
+
 Welcome to the `BiogecoBayes` wiki!
 
-Some useful resources:
+You will find here a summary of resources for Bayesian modelling in `stan`, including workshops, articles, blog posts, books, webpages, and videos:
 
-* https://mc-stan.org/
-* https://github.com/stan-dev
+## Workshops
 
-*wip, feel free to edit*
+* [Workshop1 - Linear Models](https://juliettearchambeau.github.io/BiogecoBayes/workshop1_LinearModels.html)
+* [Workshop2 - Animal model](https://juliettearchambeau.github.io/BiogecoBayes/Animal.html)
+* [Workshop3 - Binomial model](https://juliettearchambeau.github.io/BiogecoBayes/workshop3_BinomialModels.html)
+* [Workshop4 - Hierarchical models - Part 1](https://juliettearchambeau.github.io/BiogecoBayes/Workshop4_HierarchicalModels_Part1.html)
+* [Workshop4 - Hierarchical models - Part 2](https://juliettearchambeau.github.io/BiogecoBayes/Workshop4_HierarchicalModels_Part2.html.zip)
+* [Workshop5 - Population dynamics and time series](https://juliettearchambeau.github.io/BiogecoBayes/workshop5_populationDynamics_and_timeSeries.html)
+* [Workshop6 - ODE SIR](https://juliettearchambeau.github.io/BiogecoBayes/workshop6_ODE_SIR.html)
+
+## Articles
+
+## Blogs
+
+## Books
+
+## Webpages
+
+* [stan website](https://mc-stan.org/)
+* [stan GitHub](https://github.com/stan-dev)
+
+## Videos
+
+* [Richard McElreath's youtube channel](https://www.youtube.com/channel/UCNJK6_DZvcMqNSzQdEkzvzA)
+* [Stan youtube channel](https://www.youtube.com/channel/UCwgN5srGpBH4M-Zc2cAluOA)
