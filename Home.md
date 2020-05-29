@@ -18,12 +18,17 @@ You will find here a summary of resources for Bayesian modelling in `stan`, incl
 
 ## Blogs
 
+* [Michael Clark's blog]( http://m-clark.github.io/workshops/bayesian/index.html#home)
+
 ## Books
+
+* [Stan Guide](https://mc-stan.org/docs/2_21/stan-users-guide/index.html)
 
 ## Webpages
 
 * [stan website](https://mc-stan.org/)
 * [stan GitHub](https://github.com/stan-dev)
+* [stan examples](https://github.com/stan-dev/example-models/wiki)
 
 ## Videos
 
